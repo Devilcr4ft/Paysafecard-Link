@@ -1,0 +1,15 @@
+{
+    "name": "devilcraft/psclink",
+    "type": "azuriom-plugin",
+    "description": "Better control for paysafecards.",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Azuriom\\Plugin\\PscLink\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "platform-check": false
+    }
+}

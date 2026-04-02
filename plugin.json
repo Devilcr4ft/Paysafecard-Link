@@ -1,0 +1,18 @@
+{
+    "id": "psclink",
+    "name": "Paysafecard Link",
+    "description": "Better control for paysafecards.",
+    "version": "1.0.0",
+    "url": "https://github.com/Devilcr4ft/Paysafecard-Link",
+    "authors": [
+        "Devilcraft"
+    ],
+    "azuriom_api": "1.2.0",
+    "dependencies": {
+        "shop": "^1.0.0"
+    },
+    "providers": [
+        "\\Azuriom\\Plugin\\PscLink\\Providers\\PscLinkServiceProvider",
+        "\\Azuriom\\Plugin\\PscLink\\Providers\\RouteServiceProvider"
+    ]
+}
